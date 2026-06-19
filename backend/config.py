@@ -1,8 +1,9 @@
+import os
 from pydantic_settings import BaseSettings
 from typing import Optional, List
 
 class Settings(BaseSettings):
-    DATABASE_URL: str = "sqlite:///./sta_database.db"
+    DATABASE_URL: str = "sqlite:////tmp/sta_database.db" if os.environ.get("VERCEL") else "sqlite:///./sta_database.db"
     SECRET_KEY: str = "your-secret-key-change-in-production-09876543210"
     ALGORITHM: str = "HS256"
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 30

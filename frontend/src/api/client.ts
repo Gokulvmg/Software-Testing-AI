@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 // Use empty string in dev so Vite proxy handles /api -> localhost:8000
-const API_BASE_URL = import.meta.env.VITE_API_URL || (import.meta.env.DEV ? '' : 'http://localhost:8000');
+const API_BASE_URL = import.meta.env.VITE_API_URL || (import.meta.env.DEV ? '' : '/_/backend');
 
 console.log('[API CLIENT] Initialization:');
 console.log('  - VITE_API_URL:', import.meta.env.VITE_API_URL);
