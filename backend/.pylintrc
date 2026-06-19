@@ -1,0 +1,50 @@
+[MAIN]
+# Disable specific checks that are too noisy for code snippets
+disable=
+    missing-module-docstring,
+    missing-class-docstring,
+    missing-function-docstring,
+    missing-final-newline,
+    invalid-name,
+    line-too-long,
+    too-few-public-methods,
+    too-many-arguments,
+    too-many-locals,
+    too-many-branches,
+    too-many-statements
+
+[FORMAT]
+# Maximum number of characters on a single line
+max-line-length=120
+
+[DESIGN]
+# Minimum number of public methods for a class
+min-public-methods=1
+max-attributes=10
+max-args=7
+max-locals=20
+
+[REPORTS]
+# Set to no (or n) to disable the full report
+reports=no
+
+# Set the output format
+output-format=text
+
+[MESSAGES CONTROL]
+# Enable only important checks
+enable=
+    syntax-error,
+    undefined-variable,
+    used-before-assignment,
+    unreachable,
+    dangerous-default-value,
+    pointless-statement,
+    expression-not-assigned,
+    duplicate-key,
+    confusing-with-statement,
+    unnecessary-pass,
+    bare-except,
+    broad-except,
+    eval-used,
+    exec-used
